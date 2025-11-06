@@ -1,0 +1,20 @@
+table{
+    width: 100%;
+}
+table, th, td{
+    border: 1px solid black;
+    padding: 15px;
+    
+}
+th{
+    background-color: rgb(25, 218, 25);
+}
+td{
+    background-color: rgb(61, 190, 44);
+    text-align: center;
+}
+caption{
+    color: brown;
+    font-family: 'Trocchi', serif;
+    font-size:  45px;
+}
